@@ -4,19 +4,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
 </head>
 <body>
     <h1>Hello, World!</h1>
     <div class="container">
         <div class="red-alliance">
             <h1>RED ALLIANCE</h1>
+            <span id="redTotal">0</span>
             <h3>AUTO</h3>
                 <div class="score-cat">
                     <h4>Hive Tips</h4>
                     <div class="buttons">
-                        <button class="minus">-</button>
-                        <p>0</p>
-                        <button class="plus">+</button>
+                        <button onclick="changeRATips(-1)" class="minus">-</button>
+                        <p><span id="RATips">0</span></p>
+                        <button onclick="changeRATips(1)" class="plus">+</button>
                     </div>
                 </div>
                 <div class="score-cat">
@@ -198,7 +200,7 @@
     </div>
     <footer>
         <nav>
-            <div class='w3-bottom'>
+            <!-- <div class='w3-bottom'> -->
                 <ul class="footer">
                     <li><a href="index.htm">return home</a></li>
                     <li><a href="https://github.com/kyleahleaman/ftc-biobuzz-scorer">created by cyclones 22828</a></li>
@@ -207,7 +209,7 @@
 
                     <!-- add buttons within <li> -->
                 </ul>
-            </div>
+            <!-- </div> -->
         </nav>
     </footer>
 </body>
