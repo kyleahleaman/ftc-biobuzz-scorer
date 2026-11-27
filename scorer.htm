@@ -24,17 +24,17 @@
                 <div class="score-cat">
                     <h4>Robot Leave</h4>
                     <div class="buttons">
-                        <button class="minus">-</button>
-                        <p>0</p>
-                        <button class="plus">+</button>
+                        <button onclick="changeRALeave(-1)" class="minus">-</button>
+                        <p><span id="RALeave">0</span></p>
+                        <button onclick="changeRALeave(1)" class="plus">+</button>
                     </div>
                 </div>
                 <div class="score-cat">
                     <h4>Robot Park</h4>
                     <div class="buttons">
-                        <button class="minus">-</button>
-                        <p>0</p>
-                        <button class="plus">+</button>
+                        <button onclick="changeRAPark(-1)" class="minus">-</button>
+                        <p><span id="RAPark">0</span></p>
+                        <button onclick="changeRAPark(1)" class="plus">+</button>
                     </div>
                 </div>
             <h3>TELEOP</h3>
